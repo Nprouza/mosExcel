@@ -1,6 +1,0 @@
-Student, Course, Grade
-Fetty, Physics, 76
-Jacob, Pre-Calculus, 92
-Carson, Academic Algebra, 82
-Bryson, Software Engineering, 97
-Cody, Calculus, 102
